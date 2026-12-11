@@ -16,6 +16,10 @@
 /* ── CONFIG ─────────────────────────────────────────── */
 const REVIEW_OPEN   = true;      // his pick 12/9: open when it goes live (push only on his word). false = students locked out; only Teacher Access works.
 const SHARE_MODE    = !!window.SHARE_MODE;
+// A refresh opens at the top of the page (Marcos 12/10, a picture of a refreshed cover cut off at the top: "when i refresh,
+// why is it starting there … im referring to the spot on the page" → "Yes, the six now"). Chrome otherwise puts a
+// refreshed page back near where it was scrolled; every screen change already starts at the top (show()).
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 /* Marcos 12/9 ("Kid's own Part A"): like the real test, nothing tells a student whether Part A was right until Part B
    is answered — Part B shows the student's OWN Part A pick, and after Part B both parts' right/wrong, the right answers
    and both why lists show. Scoring stays one point per part (his rule). Inference Practice and Find The Proof keep
